@@ -1,0 +1,265 @@
+{
+  "renderer": "@resvg/resvg-js 2.6.2",
+  "pngs": [
+    {
+      "path": "brand/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "source": "brand/apple-touch-icon.svg",
+      "sourceSha256": "f9a6673d11269c01be1c6191dcc02ef87c08c60aeea1f142166d2444c9b0badb",
+      "sha256": "a297a0ffe5c86e697ec1aea4a80eabc20a11e6026d55380dbd7982ffef847b65"
+    },
+    {
+      "path": "brand/archive/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "source": "brand/archive/apple-touch-icon.svg",
+      "sourceSha256": "33bb30dfc187b8dca4ab34632c338ee93dd760d7c4ce1e615422ebcfc03f183d",
+      "sha256": "fd9ab61de56e75e54d37afbb75e3fd8938fc99e4f069ea3458973372f69ba8e3"
+    },
+    {
+      "path": "brand/archive/favicon-16.png",
+      "width": 16,
+      "height": 16,
+      "source": "brand/keepia-archive-mark.svg",
+      "sourceSha256": "910f5fbfc40218c2ad52d3ad0e9e3a33a8be172ea2bbfa0b07c99a613b1c3bef",
+      "sha256": "29978e15a1a80a35d1e91ff165125331d625fcf3b850b22a965af4253ed66553"
+    },
+    {
+      "path": "brand/archive/favicon-32.png",
+      "width": 32,
+      "height": 32,
+      "source": "brand/keepia-archive-mark.svg",
+      "sourceSha256": "910f5fbfc40218c2ad52d3ad0e9e3a33a8be172ea2bbfa0b07c99a613b1c3bef",
+      "sha256": "eb93a8596dc09edb2f8e109e6d35cebe60eda5fcdb70d62dffaa038f5a359eaa"
+    },
+    {
+      "path": "brand/archive/favicon-48.png",
+      "width": 48,
+      "height": 48,
+      "source": "brand/keepia-archive-mark.svg",
+      "sourceSha256": "910f5fbfc40218c2ad52d3ad0e9e3a33a8be172ea2bbfa0b07c99a613b1c3bef",
+      "sha256": "45b4a536d5e0fa852876d08e69212b496c72d4e4a158422914f8b0fff15e6d47"
+    },
+    {
+      "path": "brand/archive/icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "source": "brand/archive/apple-touch-icon.svg",
+      "sourceSha256": "33bb30dfc187b8dca4ab34632c338ee93dd760d7c4ce1e615422ebcfc03f183d",
+      "sha256": "6da75fdead68288aadd7659b3ae2cc4cf076344424ce67cb95645f3a2e69f2c4"
+    },
+    {
+      "path": "brand/archive/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "source": "brand/keepia-archive-mark.svg",
+      "sourceSha256": "910f5fbfc40218c2ad52d3ad0e9e3a33a8be172ea2bbfa0b07c99a613b1c3bef",
+      "sha256": "c94f40fbd6339cedbfc5fcc73ec4ef2a8c7ecc9c300e6923733bf0a4ef93009b"
+    },
+    {
+      "path": "brand/archive/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/keepia-archive-mark.svg",
+      "sourceSha256": "910f5fbfc40218c2ad52d3ad0e9e3a33a8be172ea2bbfa0b07c99a613b1c3bef",
+      "sha256": "610d6d7c82b19f1317136612db7e97d49bc155f10274981866e0aa714822680a"
+    },
+    {
+      "path": "brand/archive/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/archive/icon-maskable.svg",
+      "sourceSha256": "3eaa7f12803f321bd04e380e42b6fa14801e4f3d33575e1f203873809c011520",
+      "sha256": "89b3601a58a8ba11328aff2953eb12a739267e3128b4efc3d939c20bde46ad07"
+    },
+    {
+      "path": "brand/favicon-16.png",
+      "width": 16,
+      "height": 16,
+      "source": "brand/keepia-mark.svg",
+      "sourceSha256": "289b2217c36d5d345e0a7bf1fa8481d3fca446ec2d18cc23912b67bc1c113778",
+      "sha256": "018aa5468c86aa1cf1375b42cbc38fa3b76df29d75cf661d546282f3cbf4c080"
+    },
+    {
+      "path": "brand/favicon-32.png",
+      "width": 32,
+      "height": 32,
+      "source": "brand/keepia-mark.svg",
+      "sourceSha256": "289b2217c36d5d345e0a7bf1fa8481d3fca446ec2d18cc23912b67bc1c113778",
+      "sha256": "07f9c0bf90bb0377f976e1f45434c9edcbf7d4c136634d7a7b0bcfa2691bf684"
+    },
+    {
+      "path": "brand/favicon-48.png",
+      "width": 48,
+      "height": 48,
+      "source": "brand/keepia-mark.svg",
+      "sourceSha256": "289b2217c36d5d345e0a7bf1fa8481d3fca446ec2d18cc23912b67bc1c113778",
+      "sha256": "69a26c547ef1d4abcbbecb4d2e7aa4f2edf4237d87ac4774f2030d3fcf3c4fc4"
+    },
+    {
+      "path": "brand/icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "source": "brand/apple-touch-icon.svg",
+      "sourceSha256": "f9a6673d11269c01be1c6191dcc02ef87c08c60aeea1f142166d2444c9b0badb",
+      "sha256": "e22a9757ec94053054e319ad6928ce733f2af10c055939cb51a1dc62eb83ffa7"
+    },
+    {
+      "path": "brand/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "source": "brand/keepia-mark.svg",
+      "sourceSha256": "289b2217c36d5d345e0a7bf1fa8481d3fca446ec2d18cc23912b67bc1c113778",
+      "sha256": "f65e9b6472814c3d9322b3d381d9f48f0f52a99ea5abfc8c39cdbdd4e87a7431"
+    },
+    {
+      "path": "brand/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/keepia-mark.svg",
+      "sourceSha256": "289b2217c36d5d345e0a7bf1fa8481d3fca446ec2d18cc23912b67bc1c113778",
+      "sha256": "1e1db89804a5ae192de6d05d384cec3fc2fe4d381e3df5cf6f2df9ae9cae3076"
+    },
+    {
+      "path": "brand/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/icon-maskable.svg",
+      "sourceSha256": "43c107a2988d1922a6d2de56c26b43b102b95af0e6def32c241e356befc574be",
+      "sha256": "004f68d1e44d5f3c5fe88d0fff0e73cdcffd000adfa76f13d4da5932080de521"
+    },
+    {
+      "path": "brand/mail/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "source": "brand/mail/apple-touch-icon.svg",
+      "sourceSha256": "d952f272644d3aeaf4cb2533dade751f0489521d11e940add5d41d1d219c4153",
+      "sha256": "54b3c9bebc633b405ea4e59d7d32732c7388951a266f24169235a68dbd105413"
+    },
+    {
+      "path": "brand/mail/favicon-16.png",
+      "width": 16,
+      "height": 16,
+      "source": "brand/keepia-mail-mark.svg",
+      "sourceSha256": "68ad54e8518fa942c6808b9fbf1d51054ae3c66ca64623fcbfe9e9a5d5317328",
+      "sha256": "1cc80deb4b07a3aa814e765e91353496672ddd4c2d1f13e1a48dfefb28ae186d"
+    },
+    {
+      "path": "brand/mail/favicon-32.png",
+      "width": 32,
+      "height": 32,
+      "source": "brand/keepia-mail-mark.svg",
+      "sourceSha256": "68ad54e8518fa942c6808b9fbf1d51054ae3c66ca64623fcbfe9e9a5d5317328",
+      "sha256": "48297c10e67076a093245f869fa3430e4518d3a3d222d377cd507052c087280c"
+    },
+    {
+      "path": "brand/mail/favicon-48.png",
+      "width": 48,
+      "height": 48,
+      "source": "brand/keepia-mail-mark.svg",
+      "sourceSha256": "68ad54e8518fa942c6808b9fbf1d51054ae3c66ca64623fcbfe9e9a5d5317328",
+      "sha256": "75aefbeab95b3e2c3ff1fb39d40f2c34a714b3efa8e270a766550af580646077"
+    },
+    {
+      "path": "brand/mail/icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "source": "brand/mail/apple-touch-icon.svg",
+      "sourceSha256": "d952f272644d3aeaf4cb2533dade751f0489521d11e940add5d41d1d219c4153",
+      "sha256": "2db97d151b61dd823e4fb28e84263bf3871eb76e1fc85b17cb7ad7b99bf5c3a1"
+    },
+    {
+      "path": "brand/mail/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "source": "brand/keepia-mail-mark.svg",
+      "sourceSha256": "68ad54e8518fa942c6808b9fbf1d51054ae3c66ca64623fcbfe9e9a5d5317328",
+      "sha256": "51550e8c8cd4ba1222bdc780a7083474b312816fe413f8dbdecebf7f73f0327e"
+    },
+    {
+      "path": "brand/mail/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/keepia-mail-mark.svg",
+      "sourceSha256": "68ad54e8518fa942c6808b9fbf1d51054ae3c66ca64623fcbfe9e9a5d5317328",
+      "sha256": "b417ca53d11da65714e6c48f3e4eb7bfd64e740d21a3b79afbbc061193d48c5b"
+    },
+    {
+      "path": "brand/mail/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "source": "brand/mail/icon-maskable.svg",
+      "sourceSha256": "7b55c65a9ab0257797c4eacb8025108cd3a99186e23dadab3fa293638a7e2ed1",
+      "sha256": "4916b6e5942d84682d19699d70820ac4ee03a725fd7d09c6257376f51f9b4cc6"
+    },
+    {
+      "path": "brand/preview-g100.png",
+      "width": 1200,
+      "height": 3514,
+      "source": "brand/preview-g100.svg",
+      "sourceSha256": "266215297e0fb6ffddaf0320d97411d52301c6f5c416f653fa067a7d1e206dc9",
+      "sha256": "16267a76fc359f458c582ef688b538a5ed7bf900727f96eedec1cbc5d17b17b6"
+    },
+    {
+      "path": "brand/preview-icons.png",
+      "width": 1200,
+      "height": 1784,
+      "source": "brand/preview-icons.svg",
+      "sourceSha256": "9d2e3f6e7fd2e4aee3af1a4761edfac4a0e45a4c86ff4b030c085eac75c5a253",
+      "sha256": "948876a36c6beff2eadf02d86ec751c6baa628f1daf85fb125494a985ba3ae47"
+    },
+    {
+      "path": "brand/preview-white.png",
+      "width": 1200,
+      "height": 1657,
+      "source": "brand/preview-white.svg",
+      "sourceSha256": "331c3364ab0ada1a3fa8dbd7823a648522689a1087bbf1c0dcc665a022484998",
+      "sha256": "a8af0d563f3d4d15a2b01883ce8591af37bfdcbdee7915e62d516374bf7bf41a"
+    }
+  ],
+  "icos": [
+    {
+      "path": "brand/favicon.ico",
+      "sizes": [
+        16,
+        32,
+        48
+      ],
+      "sources": [
+        "brand/favicon-16.png",
+        "brand/favicon-32.png",
+        "brand/favicon-48.png"
+      ],
+      "sha256": "626346584c5bdf2c065c761a501633264846b6863fcc6c942c582174138df7d4"
+    },
+    {
+      "path": "brand/mail/favicon.ico",
+      "sizes": [
+        16,
+        32,
+        48
+      ],
+      "sources": [
+        "brand/mail/favicon-16.png",
+        "brand/mail/favicon-32.png",
+        "brand/mail/favicon-48.png"
+      ],
+      "sha256": "0cf8914552ba4d071452480fa21f8a0f510fb5d635cb0278fd22ab8ba3b163af"
+    },
+    {
+      "path": "brand/archive/favicon.ico",
+      "sizes": [
+        16,
+        32,
+        48
+      ],
+      "sources": [
+        "brand/archive/favicon-16.png",
+        "brand/archive/favicon-32.png",
+        "brand/archive/favicon-48.png"
+      ],
+      "sha256": "50d187147b3b427d5044cf6928dfd57570daffbb6908ce2f1c58ccb130b9c72f"
+    }
+  ]
+}

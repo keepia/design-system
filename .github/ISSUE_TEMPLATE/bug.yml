@@ -1,0 +1,53 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove tokens, passwords and private content from anything you paste.
+        Security problems: please use the private vulnerability report (link on the previous page) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+      placeholder: |
+        1. Installed `@keepia/design-system` and imported …
+        2. Rendered …
+        Expected: …
+        Actual: …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of `@keepia/design-system` (`npm ls @keepia/design-system`), or the git commit (`git rev-parse --short HEAD`).
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Carbon theme and tokens (White, G100)
+        - Brand files (logo, lockups, app icons, favicons)
+        - VitePress theme
+        - Package contents or release
+        - Build, tests or CI
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node and package manager version, VitePress version, browser, and the theme (White or G100) where it matters.
+      placeholder: Node 24, pnpm 10, VitePress 2.0.0-alpha.20, Firefox, G100
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: The command output, or a screenshot of the rendering. Pasted as code.
+      render: text

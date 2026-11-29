@@ -1,0 +1,31 @@
+{
+  "name": "Keepia",
+  "primary": "teal",
+  "logo": {
+    "grid": 32,
+    "tile": { "radius": 7 },
+    "bar": { "x": [7, 12], "y": [7, 25], "radius": 1 },
+    "tongue": { "x": [14, 18], "y": [14.25, 17.75] },
+    "chevron": { "points": [[25, 7], [17.5, 16], [25, 25]], "width": 5, "join": "miter", "miterLimit": 4, "cap": "butt" },
+    "motif": { "gap": 2 },
+    "productMarks": {
+      "mail": [
+        { "points": [[14, 7], [19.5, 11.5], [25, 7], [25, 10.5], [19.5, 15], [14, 10.5]] },
+        { "points": [[14, 13], [19.5, 17.5], [25, 13], [25, 25], [14, 25]] }
+      ],
+      "archive": [
+        { "points": [[14, 7], [25, 7], [25, 11], [14, 11]] },
+        { "points": [[15, 13], [24, 13], [24, 25], [15, 25]], "holes": [[[17.5, 15.5], [21.5, 15.5], [21.5, 17.5], [17.5, 17.5]]] }
+      ]
+    },
+    "markViewBox": [5, 5, 22, 22],
+    "clearSpace": 5,
+    "minimumPx": 16,
+    "wordmark": { "text": "keepia", "font": "IBMPlexSans-SemiBold", "tracking": -0.01 },
+    "productName": { "font": "IBMPlexSans-Regular" },
+    "products": ["mail", "archive"],
+    "lockup": { "fontSize": 100, "markScale": 1.15, "gap": 0.4, "stackedMarkScale": 2.3 },
+    "maskable": { "size": 512, "unitPx": 15.5, "safeRadius": 0.4 },
+    "monochrome": { "black": "#000000", "white": "#ffffff" }
+  }
+}
